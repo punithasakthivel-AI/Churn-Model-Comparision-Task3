@@ -1,45 +1,107 @@
-# Churn Model Comparison and Hyperparameter Tuning
+# 🌌 CHURN MODEL COMPARISON AI
 
-## Project Overview
-This project compares multiple machine learning models to predict customer churn using a subscription dataset.
+### CUSTOMER CHURN PREDICTION & INTELLIGENT MODEL ANALYTICS
 
-## Objectives
-- Analyze customer churn data.
-- Train Logistic Regression, Decision Tree, and Random Forest models.
-- Perform 5-fold cross-validation.
-- Apply Grid Search hyperparameter tuning.
-- Compare model performance using evaluation metrics.
-- Select the best-performing model.
+**Analyze. Compare. Optimize. Predict.**
 
-## Models Used
-1. Logistic Regression
-2. Decision Tree
-3. Random Forest
-4. Tuned Random Forest
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/MACHINE%20LEARNING-2563EB?style=for-the-badge)
+![Streamlit](https://img.shields.io/badge/STREAMLIT-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![EdVyro](https://img.shields.io/badge/INTERNSHIP-EDVYRO-059669?style=for-the-badge)
 
-## Evaluation Metrics
+---
+
+## 🚀 PROJECT OVERVIEW
+
+Transform subscription customer data into meaningful business intelligence using Machine Learning.
+
+This project explores customer churn patterns, compares multiple classification algorithms, evaluates model performance, and identifies the best-performing model through cross-validation and hyperparameter tuning.
+
+## 🎯 PROJECT OBJECTIVES
+
+- Analyze customer subscription data.
+- Identify important churn patterns.
+- Build and compare multiple ML classification models.
+- Evaluate model performance using standard metrics.
+- Improve model performance through hyperparameter tuning.
+- Present insights through an interactive Streamlit dashboard.
+
+## 🧠 MACHINE LEARNING MODELS
+
+| Model | Purpose |
+|---|---|
+| Logistic Regression | Baseline classification |
+| Decision Tree | Rule-based classification |
+| Random Forest | Ensemble learning |
+| Tuned Random Forest | Optimized model |
+
+## ⚙️ TECHNICAL WORKFLOW
+
+1. Data Loading & Exploration
+2. Data Preprocessing
+3. Exploratory Data Analysis
+4. Feature Preparation
+5. Model Training
+6. Model Comparison
+7. 5-Fold Cross Validation
+8. Hyperparameter Tuning
+9. Best Model Selection
+10. Business Recommendation
+
+## 📊 MODEL EVALUATION
+
+- Accuracy
 - Precision
 - Recall
 - F1-Score
-- ROC-AUC
+- Confusion Matrix
+- Cross-Validation Results
 
-## Tools and Technologies
+## 🖥️ INTERACTIVE DASHBOARD
+
+Explore the project through a Streamlit dashboard featuring:
+
+- Executive Overview
+- Model Performance Comparison
+- Cross Validation Analysis
+- Hyperparameter Tuning
+- Best Model Recommendation
+- Dataset Explorer
+
+## 🛠️ TECHNOLOGIES USED
+
 - Python
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
 - Scikit-learn
-- VS Code
-- Jupyter Notebook
+- Streamlit
 
-## Project Files
-- `Churn_Model_Comparison.ipynb` – Complete project notebook.
-- `subscription-churn-sample.csv` – Dataset.
-- `README.md` – Project documentation.
+## 📁 PROJECT STRUCTURE
 
-## Conclusion
-Multiple machine learning models were evaluated, and hyperparameter tuning was performed to identify a suitable model for customer churn prediction. The selected model can help a retention team identify customers who may be at risk of leaving.
+```text
+Churn-Model-Comparison-Task3/
+│
+├── app.py
+├── Churn_Model_Comparison.ipynb
+├── Subscription churn sample.csv
+└── README.md
+```
+
+## 💡 BUSINESS VALUE
+
+The project demonstrates how machine learning can help businesses understand customer behavior, identify churn patterns, and make data-driven customer retention decisions.
+
+## 👩‍💻 PROJECT INFORMATION
+
+**Project:** Customer Churn Model Comparison  
+**Domain:** Artificial Intelligence & Machine Learning  
+**Internship:** EdVyro  
+**Language:** Python
 
 ---
-**Project Type:** AI & Machine Learning
+
+**Built with Python, Machine Learning & Streamlit.**
+
+⭐ If you find this project interesting, feel free to explore the repository!
